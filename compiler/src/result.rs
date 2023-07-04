@@ -6,13 +6,7 @@ pub enum Error {
     #[error(transparent)]
     Anyhow(#[from] anyhow::Error),
     #[error(transparent)]
-    CargoMetadata(#[from] cargo_metadata::Error),
-    #[error(transparent)]
-    Etc(#[from] etc::Error),
-    #[error(transparent)]
-    Io(#[from] std::io::Error),
-    #[error(transparent)]
-    Codegen(#[from] zgen::Error),
+    Codegen(#[from] zingen::Error),
     #[error(transparent)]
     Wasm(#[from] wasmtime_environ::WasmError),
 }
