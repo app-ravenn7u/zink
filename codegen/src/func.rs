@@ -34,7 +34,7 @@ const SSTORE: [OpCode; 6] = [
     OpCode::JUMP,
 ];
 
-/// Function selector.
+/// EVM built-in function.
 #[derive(Clone, Copy, Debug, PartialOrd, Ord, PartialEq, Eq, Hash)]
 pub enum Func {
     /// Run function select.
@@ -53,6 +53,9 @@ pub enum Func {
     Log3,
     /// Run function log4.
     Log4,
+
+    // zinkc helper functions
+    EmitABI,
 }
 
 impl Func {
@@ -67,6 +70,7 @@ impl Func {
             Self::Log2 => 6,
             Self::Log3 => 8,
             Self::Log4 => 10,
+            _ => 0,
         }
     }
 
@@ -81,6 +85,7 @@ impl Func {
             Self::Log2 => 0,
             Self::Log3 => 0,
             Self::Log4 => 0,
+            _ => 0,
         }
     }
 
@@ -137,6 +142,7 @@ impl TryFrom<(&str, &str)> for Func {
             ("evm", "log2") => Ok(Self::Log2),
             ("evm", "log3") => Ok(Self::Log3),
             ("evm", "log4") => Ok(Self::Log4),
+            ("zinkc", "emit_abi") => Ok(Self::EmitABI),
             _ => {
                 tracing::error!("Failed to load host function: {:?}", import);
                 Err(Error::HostFuncNotFound(module.into(), name.into()))
