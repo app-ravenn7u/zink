@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["LocalSlotType"],"struct":["LocalSlot","Locals"]};

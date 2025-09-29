@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["ALICE","CONTRACT","GAS_LIMIT"],"struct":["EVM","Info"]};

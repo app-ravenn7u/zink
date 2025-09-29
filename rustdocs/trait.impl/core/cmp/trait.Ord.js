@@ -1,0 +1,9 @@
+(function() {
+    var implementors = Object.fromEntries([["evm_opcodes",[["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/cmp/trait.Ord.html\" title=\"trait core::cmp::Ord\">Ord</a> for <a class=\"enum\" href=\"evm_opcodes/enum.Cancun.html\" title=\"enum evm_opcodes::Cancun\">Cancun</a>"],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/cmp/trait.Ord.html\" title=\"trait core::cmp::Ord\">Ord</a> for <a class=\"enum\" href=\"evm_opcodes/enum.Group.html\" title=\"enum evm_opcodes::Group\">Group</a>"],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/cmp/trait.Ord.html\" title=\"trait core::cmp::Ord\">Ord</a> for <a class=\"enum\" href=\"evm_opcodes/enum.ShangHai.html\" title=\"enum evm_opcodes::ShangHai\">ShangHai</a>"],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/cmp/trait.Ord.html\" title=\"trait core::cmp::Ord\">Ord</a> for <a class=\"enum\" href=\"evm_opcodes/enum.Upgrade.html\" title=\"enum evm_opcodes::Upgrade\">Upgrade</a>"]]],["zingen",[["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/cmp/trait.Ord.html\" title=\"trait core::cmp::Ord\">Ord</a> for <a class=\"enum\" href=\"zingen/wasm/enum.HostFunc.html\" title=\"enum zingen::wasm::HostFunc\">HostFunc</a>"],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/cmp/trait.Ord.html\" title=\"trait core::cmp::Ord\">Ord</a> for <a class=\"enum\" href=\"zingen/wasm/host/enum.CompilerLabel.html\" title=\"enum zingen::wasm::host::CompilerLabel\">CompilerLabel</a>"]]]]);
+    if (window.register_implementors) {
+        window.register_implementors(implementors);
+    } else {
+        window.pending_implementors = implementors;
+    }
+})()
+//{"start":57,"fragment_lengths":[983,533]}

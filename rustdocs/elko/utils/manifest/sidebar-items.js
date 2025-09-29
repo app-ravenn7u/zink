@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["Dependencies","DevDependencies","Lib","Manifest","Package","Workspace"]};

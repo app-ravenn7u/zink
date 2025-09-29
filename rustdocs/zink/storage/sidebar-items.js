@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"macro":["impl_value"],"mod":["dkmapping","mapping","value"],"trait":["Storage","TransientStorage","Value"]};
